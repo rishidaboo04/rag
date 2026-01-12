@@ -1,0 +1,18 @@
+# RAG Demo Application Dependencies
+# ===================================
+
+# FastAPI and server
+fastapi
+uvicorn[standard]
+
+# Environment configuration
+python-dotenv
+
+# Haystack RAG framework
+haystack-ai
+
+# Sentence transformers for embeddings
+sentence-transformers
+
+# Pydantic for data validation (included with FastAPI, but explicit is good)
+pydantic
